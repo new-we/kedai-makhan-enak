@@ -850,29 +850,39 @@
       .b-summary { padding: 16px 18px; line-height: 1.7; margin-bottom: 22px; }
       .toast { padding: 14px 22px; line-height: 1.5; }
 
-      /* HP: kartu menu satu kolom lebar, semua jarak dilonggarkan */
+      /* HP: kartu menu dua kolom, jarak antar kotak & tulisan tetap lega */
       @media (max-width: 640px) {
         .hero-inner { padding: 48px 22px 44px; }
         .hero h1 { margin: 18px 0 12px; }
         .hero-chips { gap: 10px; margin-top: 26px; }
         .chip-link, .chip-info { padding: 11px 16px; }
-        .toolbar-inner { padding: 14px 16px 12px; gap: 12px; }
+        .toolbar-inner { padding: 14px 14px 12px; gap: 12px; }
         .filters { gap: 9px; }
         .filter-btn { padding: 10px 18px; }
-        main { padding: 10px 18px 48px; }
+        main { padding: 10px 14px 48px; }
         body.has-cart main { padding-bottom: 132px; }
         .custom-banner { margin-top: 24px; padding: 26px 22px; gap: 20px; }
-        .cat-head { margin: 38px 2px 18px; flex-direction: column; align-items: flex-start; gap: 6px; }
-        .grid { grid-template-columns: 1fr; gap: 22px; }
-        .card-photo img { aspect-ratio: 16 / 10; }
-        .card-body { padding: 20px 20px 22px; gap: 13px; }
-        .card-name { font-size: 1.18rem; }
-        .seg button { min-height: 46px; font-size: .95rem; }
-        .levels { gap: 8px; }
-        .levels button { min-height: 46px; }
-        .card-foot { flex-direction: row; align-items: center; }
-        .card-foot .add-btn { width: auto; justify-content: center; }
-        .card-foot .stepper { width: auto; justify-content: flex-start; }
+        .cat-head { margin: 40px 2px 18px; flex-direction: row; align-items: baseline; gap: 6px 10px; }
+        .cat-head h2 { font-size: 1.5rem; }
+        .cat-head p { font-size: .82rem; }
+        .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+        .card { min-width: 0; }
+        .card-photo img { aspect-ratio: 4 / 3; }
+        .card-body { padding: 15px 13px 16px; gap: 11px; }
+        .card-name { font-size: 1rem; line-height: 1.35; }
+        .card-meta { font-size: .8rem; line-height: 1.5; }
+        .card .opts { gap: 14px; }
+        .card .opts > div { gap: 8px; }
+        .card .opt-label { font-size: .68rem; letter-spacing: .05em; line-height: 1.5; }
+        .card .seg { padding: 4px; gap: 4px; }
+        .card .seg button { min-height: 40px; padding: 0 4px; font-size: .88rem; }
+        .card .levels { gap: 4px; }
+        .card .levels button { min-width: 0; min-height: 38px; padding: 0; border-radius: 10px; font-size: .88rem; }
+        .card-foot { flex-direction: column; align-items: stretch; gap: 11px; padding-top: 6px; }
+        .card-foot .price { font-size: 1.02rem; }
+        .card-control { width: 100%; }
+        .card-foot .stepper { display: flex; width: 100%; justify-content: space-between; padding: 4px; }
+        .card-foot .stepper button { width: 40px; height: 40px; min-height: 40px; }
         .howto { margin-top: 48px; padding: 26px 22px; }
         .step { padding: 18px; }
         .visit { padding: 26px 22px; }
@@ -884,6 +894,14 @@
         .modal-foot { flex-direction: column; align-items: stretch; }
         .modal-foot .stepper { align-self: flex-start; }
         .builder-foot { padding-left: 20px; padding-right: 20px; }
+      }
+      /* HP sangat kecil: tetap dua kolom, jarak disesuaikan sedikit */
+      @media (max-width: 360px) {
+        main { padding-left: 12px; padding-right: 12px; }
+        .toolbar-inner { padding-left: 12px; padding-right: 12px; }
+        .grid { gap: 18px 12px; }
+        .card-body { padding: 13px 11px 14px; }
+        .card-name { font-size: .95rem; }
       }
 
       @keyframes pop { 0% { transform: scale(.5); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
