@@ -686,35 +686,57 @@
       /* ---------- Atur Kesukaanmu Sendiri ---------- */
       .custom-banner {
         margin-top: 22px;
-        display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
-        background: var(--gold);
-        color: #3a1503;
+        display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between;
+        background: linear-gradient(135deg, #7e1216 0%, #57100f 58%, #430b0a 100%);
+        color: #ffeeda;
+        border: 1px solid rgba(233, 161, 59, .35);
         border-radius: 22px;
-        padding: 20px;
-        box-shadow: var(--shadow-sm);
+        padding: 22px 20px;
+        box-shadow: var(--shadow);
       }
-      @media (prefers-color-scheme: dark) { .custom-banner { background: #6b3d0d; color: #ffe9c4; } }
-      .custom-banner h2 { margin: 0 0 4px; font-size: 1.45rem; color: #57100f; }
-      @media (prefers-color-scheme: dark) { .custom-banner h2 { color: #ffd9a0; } }
-      .custom-banner p { margin: 0; font-weight: 600; font-size: .92rem; line-height: 1.5; max-width: 52ch; }
+      @media (prefers-color-scheme: dark) { .custom-banner { background: linear-gradient(135deg, #57100f 0%, #430b0a 60%, #2b0605 100%); } }
+      .custom-banner h2 { margin: 0 0 5px; font-size: 1.5rem; color: #fff7ea; }
+      .custom-banner h2 .gold { color: var(--gold); }
+      .cb-lede { margin: 0; font-weight: 600; font-size: .93rem; line-height: 1.55; max-width: 54ch; color: #ffd9b0; }
+      .cb-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; max-width: 560px; }
+      .cb-chip {
+        display: inline-flex; align-items: baseline; gap: 6px;
+        background: rgba(255, 240, 214, .1);
+        border: 1px solid rgba(255, 217, 160, .38);
+        color: #fff3df;
+        border-radius: 999px;
+        padding: 5px 12px;
+        font-weight: 700; font-size: .82rem;
+        white-space: nowrap;
+      }
+      .cb-chip b { color: var(--gold); font-weight: 800; font-size: .78rem; }
+      .cb-example {
+        margin: 13px 0 0;
+        font-size: .86rem; font-weight: 600; line-height: 1.5;
+        color: #ffe9c4;
+      }
+      .cb-example strong { color: #fff; font-weight: 800; }
       .cb-badge {
-        display: inline-block; margin-top: 9px;
-        background: rgba(87, 16, 15, .9); color: #ffe9bd;
+        display: inline-block; margin-top: 11px;
+        background: var(--gold); color: #3a1503;
         font-weight: 800; font-size: .78rem;
         padding: 4px 11px; border-radius: 999px;
       }
       .cb-btn {
         display: inline-flex; align-items: center; gap: 9px;
         min-height: 52px; padding: 13px 24px;
-        background: var(--red); color: #fff;
+        background: var(--gold); color: #3a1503;
         border: none; border-radius: 999px;
         font-weight: 800; font-size: 1rem;
-        box-shadow: var(--shadow-sm);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, .28);
         transition: transform .15s ease;
         white-space: nowrap;
       }
       .cb-btn:active { transform: scale(.95); }
       .cb-btn svg { width: 20px; height: 20px; }
+      @media (max-width: 560px) {
+        .cb-btn { width: 100%; justify-content: center; }
+      }
       .builder .modal-body { position: relative; }
       .builder-close { position: absolute; top: 14px; right: 14px; }
       .b-sec { margin-bottom: 18px; }
@@ -818,8 +840,19 @@
     <main id="menu">
       <section class="custom-banner" aria-labelledby="customTitle">
         <div>
-          <h2 class="display" id="customTitle">Atur Kesukaanmu Sendiri</h2>
-          <p>Isi paketnya kamu yang tentukan: Mie Sadis Ori, pangsit, wonton, dimsum, sosis jumbo, pentol jumbo. Semua dihitung per pcs, atur jumlahnya satu-satu. Contoh: Mie Sadis Ori 1 + Wonton Goreng 2.</p>
+          <h2 class="display" id="customTitle">Atur <span class="gold">Kesukaanmu</span> Sendiri</h2>
+          <p class="cb-lede">Paketnya kamu yang bikin. Pilih isinya dari daftar ini — semua dihitung per pcs, tinggal atur jumlahnya satu-satu.</p>
+          <div class="cb-chips" aria-label="Pilihan isi paket per pcs">
+            <span class="cb-chip">Mie Sadis Ori <b>Rp8.000</b></span>
+            <span class="cb-chip">Pangsit Goreng <b>Rp1.000</b></span>
+            <span class="cb-chip">Pangsit Rebus <b>Rp1.000</b></span>
+            <span class="cb-chip">Wonton Goreng <b>Rp2.000</b></span>
+            <span class="cb-chip">Wonton Rebus <b>Rp2.000</b></span>
+            <span class="cb-chip">Dimsum Goreng <b>Rp3.500</b></span>
+            <span class="cb-chip">Sosis Jumbo <b>Rp3.000</b></span>
+            <span class="cb-chip">Pentol Jumbo <b>Rp3.000</b></span>
+          </div>
+          <p class="cb-example">Contoh racikan: Mie Sadis Ori 1 + Wonton Goreng 2 + Pentol Jumbo 1 — total <strong>Rp15.000</strong>.</p>
           <span class="cb-badge" id="customCount" style="display:none"></span>
         </div>
         <button class="cb-btn" id="openBuilderBtn">
