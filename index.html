@@ -738,6 +738,136 @@
       .toast.show { opacity: 1; transform: translate(-50%, 0); }
       body.no-cart .toast { bottom: calc(24px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
 
+      /* ---------- Ruang napas: jarak antar kotak & tulisan ---------- */
+      body { line-height: 1.55; }
+      .hero-inner { padding: 56px 24px 48px; }
+      .hero h1 { margin: 20px 0 12px; }
+      .hero-tag { line-height: 1.5; }
+      .hero-chips { gap: 12px; margin-top: 28px; }
+      .chip-link, .chip-info { padding: 12px 18px; }
+      .toolbar-inner { padding: 16px 20px 14px; gap: 14px; }
+      #searchInput { min-height: 54px; padding-top: 14px; padding-bottom: 14px; }
+      .filters { gap: 10px; }
+      .filter-btn { min-height: 46px; padding: 11px 20px; }
+      main { padding: 14px 20px 56px; }
+      body.has-cart main { padding-bottom: 140px; }
+      .custom-banner { margin-top: 28px; padding: 28px 26px; gap: 22px; }
+      .custom-banner h2 { margin-bottom: 10px; line-height: 1.2; }
+      .cb-lede { line-height: 1.65; }
+      .cb-btn { min-height: 56px; padding: 14px 28px; }
+      .cat-head { margin: 44px 2px 20px; flex-wrap: wrap; row-gap: 6px; }
+      .cat-head p { line-height: 1.5; }
+      .grid { gap: 20px; }
+      .card { border-radius: 22px; }
+      .card-body { padding: 18px 18px 20px; gap: 12px; }
+      .card-name { font-size: 1.1rem; line-height: 1.35; padding: 2px 0; }
+      .card-meta { line-height: 1.55; }
+      .opts { gap: 16px; }
+      .opts > div { display: flex; flex-direction: column; gap: 9px; }
+      .opt-label { line-height: 1.45; }
+      .seg { padding: 4px; gap: 4px; }
+      .seg button { min-height: 42px; }
+      .levels { gap: 7px; }
+      .levels button { min-height: 42px; border-radius: 12px; }
+      .card-foot { padding-top: 8px; gap: 12px; }
+      .price { line-height: 1.35; }
+      .add-btn { min-height: 48px; padding: 12px 20px; }
+      .stepper { padding: 4px; }
+      .stepper button { width: 42px; height: 42px; min-height: 42px; }
+      .empty-state { padding: 64px 24px; }
+      .empty-state p { line-height: 1.6; margin-bottom: 22px; }
+      .howto { margin-top: 56px; padding: 30px 26px; }
+      .howto h2 { margin-bottom: 8px; }
+      .howto > p { margin-bottom: 24px; line-height: 1.6; }
+      .steps { gap: 16px; }
+      .step { padding: 20px; gap: 16px; }
+      .step h3 { margin: 2px 0 6px; line-height: 1.4; }
+      .step p { line-height: 1.65; }
+      .visit { margin-top: 22px; padding: 28px 26px; gap: 18px; }
+      .visit h2 { margin-bottom: 8px; line-height: 1.25; }
+      .visit p { line-height: 1.6; }
+      .visit .wa-big { min-height: 54px; padding: 14px 26px; }
+      footer { padding: 40px 20px 52px; line-height: 1.7; }
+      .cart-bar { width: min(560px, calc(100% - 32px)); padding: 12px 12px 12px 22px; gap: 14px; min-height: 66px; }
+      .drawer-head { padding: 22px 24px 16px; gap: 16px; }
+      .drawer-head p { margin-top: 4px; line-height: 1.5; }
+      .drawer-body { padding: 20px 24px 28px; }
+      .line-item { padding: 17px 18px; margin-bottom: 16px; border-radius: 18px; }
+      .li-name { line-height: 1.4; }
+      .li-variant, .li-unit { margin-top: 4px; line-height: 1.45; }
+      .li-bottom { margin-top: 14px; gap: 12px; }
+      .li-note { margin-top: 14px; min-height: 46px; padding: 12px 14px; }
+      .cart-empty { padding: 44px 16px; line-height: 1.6; }
+      .checkout { margin-top: 10px; padding-top: 22px; }
+      .checkout h3 { margin-bottom: 14px; }
+      .type-seg { gap: 10px; margin-bottom: 20px; }
+      .type-seg button { min-height: 52px; padding: 12px 8px; line-height: 1.4; }
+      .field { margin-bottom: 18px; }
+      .field label { margin-bottom: 9px; line-height: 1.45; }
+      .field input, .field textarea { padding: 14px 16px; line-height: 1.55; }
+      .loc-btn { min-height: 54px; margin-top: 12px; padding: 13px 16px; }
+      .loc-hint { margin-top: 10px; line-height: 1.6; }
+      .loc-status { margin-top: 12px; padding: 13px 15px; line-height: 1.6; }
+      .total-row { margin: 22px 0 16px; gap: 14px; }
+      .total-note { line-height: 1.6; margin-bottom: 18px; }
+      .total-note.delivery { padding: 13px 15px; }
+      .wa-order { min-height: 60px; }
+      .clear-cart { margin-top: 14px; min-height: 48px; }
+      .modal { width: min(520px, calc(100% - 32px)); }
+      .modal-body { padding: 24px 24px 28px; }
+      .modal-body h2 { margin-bottom: 8px; line-height: 1.2; }
+      .modal-meta { margin-bottom: 14px; line-height: 1.55; }
+      .modal-desc { line-height: 1.7; margin-bottom: 22px; }
+      .modal .opts { gap: 18px; margin-bottom: 22px; }
+      .modal-foot { gap: 14px; }
+      .in-cart-list { margin-top: 24px; padding-top: 20px; }
+      .in-cart-list h3 { margin-bottom: 14px; }
+      .in-cart-row { padding: 12px 0; gap: 14px; }
+      .builder h2 { padding-right: 52px; }
+      .b-sec { margin-bottom: 26px; }
+      .b-sec > .opt-label { margin-bottom: 14px; line-height: 1.5; }
+      .extra-row { padding: 15px 0; gap: 14px; }
+      .extra-row .en { line-height: 1.4; }
+      .extra-row .ep { margin-top: 4px; }
+      .extra-levels { padding: 6px 0 18px; }
+      .extra-levels > div { margin-bottom: 14px !important; }
+      .extra-levels .seg, .extra-levels .levels { margin-top: 9px; }
+      .b-summary { padding: 16px 18px; line-height: 1.7; margin-bottom: 22px; }
+      .toast { padding: 14px 22px; line-height: 1.5; }
+
+      /* HP: kartu menu satu kolom lebar, semua jarak dilonggarkan */
+      @media (max-width: 640px) {
+        .hero-inner { padding: 48px 22px 44px; }
+        .hero h1 { margin: 18px 0 12px; }
+        .hero-chips { gap: 10px; margin-top: 26px; }
+        .chip-link, .chip-info { padding: 11px 16px; }
+        .toolbar-inner { padding: 14px 16px 12px; gap: 12px; }
+        .filters { gap: 9px; }
+        .filter-btn { padding: 10px 18px; }
+        main { padding: 10px 18px 48px; }
+        body.has-cart main { padding-bottom: 132px; }
+        .custom-banner { margin-top: 24px; padding: 26px 22px; gap: 20px; }
+        .cat-head { margin: 38px 2px 18px; flex-direction: column; align-items: flex-start; gap: 6px; }
+        .grid { grid-template-columns: 1fr; gap: 22px; }
+        .card-photo img { aspect-ratio: 16 / 10; }
+        .card-body { padding: 20px 20px 22px; gap: 13px; }
+        .card-name { font-size: 1.18rem; }
+        .seg button { min-height: 46px; font-size: .95rem; }
+        .levels { gap: 8px; }
+        .levels button { min-height: 46px; }
+        .card-foot { flex-direction: row; align-items: center; }
+        .card-foot .add-btn { width: auto; justify-content: center; }
+        .card-foot .stepper { width: auto; justify-content: flex-start; }
+        .howto { margin-top: 48px; padding: 26px 22px; }
+        .step { padding: 18px; }
+        .visit { padding: 26px 22px; }
+        .visit .wa-big { width: 100%; justify-content: center; }
+        footer { padding: 36px 20px 48px; }
+        .drawer-head { padding: 20px 20px 14px; }
+        .drawer-body { padding: 18px 20px 24px; }
+        .modal-body { padding: 22px 20px 26px; }
+      }
+
       @keyframes pop { 0% { transform: scale(.5); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
       @keyframes bump { 0% { transform: translate(-50%, 0) scale(1); } 40% { transform: translate(-50%, -4px) scale(1.03); } 100% { transform: translate(-50%, 0) scale(1); } }
       @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 50% { transform: translateX(5px); } 75% { transform: translateX(-3px); } }
